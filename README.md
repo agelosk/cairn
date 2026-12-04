@@ -1,5 +1,5 @@
 # Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs
-### [Paper](https://arxiv.org/abs/2611.34914)
+### [Project Page](https://agelosk.github.io/cairn/) | [Paper](https://arxiv.org/abs/2611.34914)
 
 [Agelos Kratimenos](https://agelosk.github.io/)<sup>1</sup>,
 [Kostas Daniilidis](https://www.cis.upenn.edu/~kostas/)<sup>1,2</sup>,
